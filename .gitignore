@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.streamlit/secrets.toml
+weights/*.onnx
+weights/*.part
+outputs/
+17210293_1282_720_30fps.mp4
+*.log
+.DS_Store
+Thumbs.db

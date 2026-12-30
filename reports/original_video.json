@@ -1,0 +1,34 @@
+{
+  "frames_processed": 927,
+  "source_fps": 30.0,
+  "duration_seconds": 30.9,
+  "output_width": 960,
+  "output_height": 538,
+  "both_boundaries_visible_frames": 912,
+  "both_boundaries_visible_fraction": 0.9838187702265372,
+  "processing_seconds": 1158.4217945998535,
+  "processing_fps": 0.8002266569235327,
+  "settings": {
+    "top": 0.68,
+    "bottom": 0.98,
+    "center": 0.42,
+    "thr": 22
+  },
+  "debug_overlay": false,
+  "source_name": "17210293_1282_720_30fps.mp4",
+  "source_sha256": "0df6ddeadd129e8d4f1dd18bf440115994627b2b4e5c525a2314692260ae1bd7",
+  "source_width": 1282,
+  "source_height": 720,
+  "model_sha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "sampled_boundary_coverage": 0.95,
+  "python": "3.14.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "opencv": "5.1.0",
+  "numpy": "2.6.0",
+  "onnxruntime": "1.32.0",
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "interpretation": "Unlabeled tracking coverage; not detection accuracy. Timing includes inference, callbacks and encoding; excludes auto-adjust."
+}

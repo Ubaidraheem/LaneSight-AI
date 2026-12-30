@@ -1,0 +1,150 @@
+{
+  "original_run_report": "reports/original_video.json",
+  "assets": [
+    {
+      "path": "samples/driving.mp4",
+      "bytes": 13076201,
+      "sha256": "05a7287b5a1560ad7f8071205f396ef6cca3be792d908e1eb070dbfaa83dad35"
+    },
+    {
+      "path": "samples/lane_detected.mp4",
+      "bytes": 11293003,
+      "sha256": "0a3f6592954d246db67842348112e2dc6b7f16975fcdf68c8c633a4646eff885"
+    },
+    {
+      "path": "screenshots/AppOverview.png",
+      "bytes": 251298,
+      "sha256": "70f4171bf81579ca5656f9e80b2fcd8168f8d6770749472a733d3c3318427aa4",
+      "dimensions": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00000_input.jpg",
+      "bytes": 225356,
+      "sha256": "1e70700035f864206f07d16eea8febd8dd61e3e80aca5883ef26d4cbe7ef4287",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00000_mask.jpg",
+      "bytes": 232379,
+      "sha256": "fe9f4616673a27ce92801a1774031d7f104d434cc6220a4726fc2551fd660701",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00000_result.jpg",
+      "bytes": 225548,
+      "sha256": "14a4b21ce1c40275672c2b1e734f6e22e83faf397bd081e796f42486beb319f1",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00463_input.jpg",
+      "bytes": 186096,
+      "sha256": "6623dedcabbe48291695be5e4fe43e5150cb47c49ddd6c1ecbcf68bd195aed11",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00463_mask.jpg",
+      "bytes": 191987,
+      "sha256": "58fd811787319ee0818e880a5b39f261ecdca20cbe1b9fa95e4045b6e92cf26c",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00463_result.jpg",
+      "bytes": 185551,
+      "sha256": "33581806c5e92c8d58876c1541a7da981401b5960ba1854db66546a0451a6231",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00926_input.jpg",
+      "bytes": 194049,
+      "sha256": "e60d80662a1f0b184880d203628edfeac08f6b126bb18ccdb649231521138e15",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00926_mask.jpg",
+      "bytes": 200350,
+      "sha256": "725d2cc31d107bd9c4cbfff9876c0ce96ab64dd74b32853b1ad1022b7ffb65a1",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/frames/17210293_1282_720_30fps_00926_result.jpg",
+      "bytes": 194504,
+      "sha256": "aa9a46f93add677365aed09e4232db9988748e37b00d402c453ecdf74f01d177",
+      "dimensions": [
+        960,
+        538
+      ]
+    },
+    {
+      "path": "screenshots/LaneDetection.gif",
+      "bytes": 2772170,
+      "sha256": "8d440c124da47e7ce11277c3b32f7de3dca55afcaac449a28f7183403e12c7ca",
+      "dimensions": [
+        480,
+        269
+      ]
+    },
+    {
+      "path": "screenshots/LanePreview.png",
+      "bytes": 484952,
+      "sha256": "648eec66529d8c879fa4c037af766411c10d87cd72d8c64efca63bc8303dba19",
+      "dimensions": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "path": "screenshots/ManualSettings.png",
+      "bytes": 484763,
+      "sha256": "c6d01254acbc69213266eaf3a62ef232738284de61a7644bd599bfbf74846d50",
+      "dimensions": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "path": "screenshots/SegmentationView.png",
+      "bytes": 485879,
+      "sha256": "d51e418915867449091cc9fe43e3f251ee3f1b9f06a81840e7adc51f6b52f6df",
+      "dimensions": [
+        1600,
+        1050
+      ]
+    },
+    {
+      "path": "screenshots/VideoExport.png",
+      "bytes": 941435,
+      "sha256": "94ea53ffe5a7df0aea79f117ab16128e2db9a986d00c2ac88fe7d4ae55f3a9e9",
+      "dimensions": [
+        1600,
+        1050
+      ]
+    }
+  ]
+}
