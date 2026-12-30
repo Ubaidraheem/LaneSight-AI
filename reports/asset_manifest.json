@@ -3,18 +3,18 @@
   "assets": [
     {
       "path": "samples/driving.mp4",
-      "bytes": 13076201,
-      "sha256": "05a7287b5a1560ad7f8071205f396ef6cca3be792d908e1eb070dbfaa83dad35"
+      "bytes": 3602616,
+      "sha256": "7c2b323108ad6e818fc60141f8181b9e56dbd1a9a85f39f31f6f462f7ae77bd8"
     },
     {
       "path": "samples/lane_detected.mp4",
-      "bytes": 11293003,
-      "sha256": "0a3f6592954d246db67842348112e2dc6b7f16975fcdf68c8c633a4646eff885"
+      "bytes": 3596940,
+      "sha256": "7b1d949d08fa34103fdf52411456c4e0810a5ef6acdd81783ac9bb86f0f08606"
     },
     {
       "path": "screenshots/AppOverview.png",
-      "bytes": 251298,
-      "sha256": "70f4171bf81579ca5656f9e80b2fcd8168f8d6770749472a733d3c3318427aa4",
+      "bytes": 251344,
+      "sha256": "b6ab40006f2512f305602333424382b1fb43d6ce77417aa7a6e43b84f496ba1f",
       "dimensions": [
         1600,
         1050
@@ -112,8 +112,8 @@
     },
     {
       "path": "screenshots/LanePreview.png",
-      "bytes": 484952,
-      "sha256": "648eec66529d8c879fa4c037af766411c10d87cd72d8c64efca63bc8303dba19",
+      "bytes": 473040,
+      "sha256": "0f1a4d869e38639f56295a893636569747e5e8b7dc7eb95615b93cb564703432",
       "dimensions": [
         1600,
         1050
@@ -121,8 +121,8 @@
     },
     {
       "path": "screenshots/ManualSettings.png",
-      "bytes": 484763,
-      "sha256": "c6d01254acbc69213266eaf3a62ef232738284de61a7644bd599bfbf74846d50",
+      "bytes": 638117,
+      "sha256": "b2e75ba68ed4d0634b73a56d118c97fd3049deb961b2055f3757fc215c81e528",
       "dimensions": [
         1600,
         1050
@@ -130,8 +130,8 @@
     },
     {
       "path": "screenshots/SegmentationView.png",
-      "bytes": 485879,
-      "sha256": "d51e418915867449091cc9fe43e3f251ee3f1b9f06a81840e7adc51f6b52f6df",
+      "bytes": 476318,
+      "sha256": "e2f1c15cd63dadc7f5f3a9583fc83ec27204698344f2e8f3981fb1c8ef9f6fb0",
       "dimensions": [
         1600,
         1050
@@ -139,8 +139,8 @@
     },
     {
       "path": "screenshots/VideoExport.png",
-      "bytes": 941435,
-      "sha256": "94ea53ffe5a7df0aea79f117ab16128e2db9a986d00c2ac88fe7d4ae55f3a9e9",
+      "bytes": 870988,
+      "sha256": "855584d2920c27de537d52ebb7a17e6a19dd693ef4398ef0916d433b471f887c",
       "dimensions": [
         1600,
         1050

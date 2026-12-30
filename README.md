@@ -112,7 +112,7 @@ python -m streamlit run app.py
 
 This writes a browser-compatible annotated video, a JSON report, and beginning/middle/end input, result, and diagnostic frames. Pass a video directory instead of a file to process multiple clips. Use `--max-width` to change the export width.
 
-The included sample is a smaller transcode of the supplied clip. The published original-input report records the original file's hash; compression can change predictions slightly. Details are in [`samples/README.md`](samples/README.md).
+The included input and annotated videos are smaller full-length distribution copies. The published original-input report records the original file's hash; compression can change predictions slightly. Details are in [`samples/README.md`](samples/README.md).
 
 ## Under the hood
 

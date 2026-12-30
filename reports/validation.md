@@ -5,6 +5,10 @@
 The real YOLOP ONNX model processed **all 927 frames** of the supplied
 `17210293_1282_720_30fps.mp4`, a 30.9-second daytime mountain-road clip.
 The complete [annotated MP4](../samples/lane_detected.mp4) is included.
+The distributed MP4 is a smaller 900 kb/s copy of the full annotated export,
+preserving its 927 frames, 960 × 538 dimensions and 30 FPS. The full-quality
+export remains local in `outputs/original/`; the timing below describes
+that original detection/export run before distribution compression.
 The unedited [JSON run report](original_video.json) contains source and
 model SHA-256 digests, settings, software versions and timings.
 
