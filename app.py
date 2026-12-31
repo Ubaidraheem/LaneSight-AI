@@ -5,10 +5,16 @@ from pathlib import Path
 import cv2
 import streamlit as st
 from autotune import auto_settings
+from model import get_model
 from detector import LaneDetector
 from pipeline import process_video
 
 st.set_page_config(page_title="LaneSight AI · Video Lane Detection", page_icon="🛣️", layout="wide")
+try:
+    get_model()
+except Exception as exc:
+    st.error(f"Could not initialize the YOLOP lane detector: {exc}")
+    st.stop()
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
 html,body,.stApp,.stApp p,.stApp label,h1,h2,h3{font-family:'Figtree',sans-serif}
@@ -83,7 +89,6 @@ if src is not None:
                 st.session_state.tuned = auto_settings(str(src))
         except (FileNotFoundError, RuntimeError) as exc:
             st.error(str(exc))
-            st.info("Install the model with: python download_model.py")
             st.stop()
         st.session_state.video = video_id
         st.session_state.pop("result", None)

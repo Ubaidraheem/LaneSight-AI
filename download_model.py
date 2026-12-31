@@ -2,7 +2,9 @@
 import hashlib
 import os
 import time
+from http.client import HTTPException
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 import urllib.request
 
 REVISION = "8d8f68df318c71f01d6f813c024df646c7d1978f"
@@ -15,13 +17,14 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def main():
-    target = Path(os.getenv("LANESIGHT_MODEL", Path(__file__).parent / "weights" / "yolop-640-640.onnx"))
+def ensure_weights(path):
+    target = Path(path)
     if target.exists() and digest(target) == SHA256:
         print(f"Model already verified: {target}")
         return
     target.parent.mkdir(parents=True, exist_ok=True)
-    partial = target.with_name(target.name + ".part")
+    with NamedTemporaryFile(dir=target.parent, suffix=".part", delete=False) as temp:
+        partial = Path(temp.name)
     try:
         for attempt in range(3):
             try:
@@ -30,9 +33,9 @@ def main():
                     while chunk := response.read(1024 * 1024):
                         output.write(chunk)
                 break
-            except OSError:
+            except (OSError, HTTPException) as exc:
                 if attempt == 2:
-                    raise
+                    raise RuntimeError(f"Could not download YOLOP weights from {URL} to {target}: {exc}") from exc
                 time.sleep(attempt + 1)
         if digest(partial) != SHA256:
             raise RuntimeError("Model checksum mismatch; existing weights were not replaced.")
@@ -43,4 +46,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    ensure_weights(os.getenv("LANESIGHT_MODEL", Path(__file__).parent / "weights" / "yolop-640-640.onnx"))

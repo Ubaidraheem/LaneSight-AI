@@ -4,6 +4,7 @@ from functools import lru_cache
 import cv2
 import numpy as np
 import onnxruntime as ort
+from download_model import ensure_weights
 
 PATH = os.getenv("LANESIGHT_MODEL", os.path.join(os.path.dirname(__file__), "weights", "yolop-640-640.onnx"))
 SIZE = 640
@@ -12,8 +13,8 @@ STD = np.float32([0.229, 0.224, 0.225])
 
 class YolopModel:
     def __init__(self, path=PATH):
-        if not os.path.isfile(path):
-            raise FileNotFoundError(f"Model not found at {path}. Run: python download_model.py")
+        if not os.path.isfile(path) or os.path.getsize(path) == 0:
+            ensure_weights(path)
         available = ort.get_available_providers()
         wanted = [p for p in ("CUDAExecutionProvider", "CPUExecutionProvider") if p in available]
         options = ort.SessionOptions()
